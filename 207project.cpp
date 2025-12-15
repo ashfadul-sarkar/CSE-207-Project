@@ -85,7 +85,7 @@ public:
         cout << "Deposit Done\n";
     }
 
-    /* Withdraw */
+
     void withdraw() {
         int acc; double amt;
         cout << "Account No: ";
@@ -146,7 +146,7 @@ public:
         show(root);
     }
 
-    /* Show Fraud */
+
     void showFraud() {
         if (fraudAcc.empty()) {
             cout << "No Fraud Transactions\n";
